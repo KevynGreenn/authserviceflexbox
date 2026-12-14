@@ -48,10 +48,10 @@ const googleCard = document.getElementById("googleAuth");
 const rememberInput = document.getElementById("remember");
 window.addEventListener("load", () => {
   // A extensão no VS Code desktop recebe o login sozinha, sem o navegador
-  // pedir para abrir o VS Code.
+  // pedir para abrir o VS Code: não há o que avisar no rodapé.
   try {
     if (rodape && callbackUrl && ehRetornoLocal(new URL(callbackUrl))) {
-      rodape.textContent = "Ao terminar, o login vai sozinho para o VS Code.";
+      rodape.hidden = true;
     }
   } catch {
     // Um callback inválido aparece como erro ao terminar o login.

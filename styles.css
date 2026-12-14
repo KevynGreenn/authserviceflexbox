@@ -175,11 +175,6 @@ h1 span {
   background: var(--papel);
 }
 
-.notice {
-  margin: 0 0 16px;
-  color: var(--texto-suave);
-}
-
 .google-button-wrap {
   display: flex;
   min-height: 46px;
